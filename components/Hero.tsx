@@ -64,7 +64,7 @@ export default function Hero() {
         <p className="text-gray-600 dark:text-gray-400 text-lg mb-8 max-w-xl mx-auto leading-relaxed">
           Building real-time embedded firmware, IoT systems, and touchscreen interfaces.
           Currently pursuing Integrated M.Tech IoT at DAVV Indore with CGPA{" "}
-          <span className="text-cyan-500 font-semibold">8.4</span>.
+          <span className="text-cyan-500 font-semibold">7.55</span>.
         </p>
 
         {/* CTA Buttons */}
