@@ -11,6 +11,9 @@ export const metadata: Metadata = {
   description:
     "Portfolio of Deepak Sisodiya — IoT Engineer, Embedded Systems Developer, M.Tech IoT student at DAVV Indore.",
   keywords: ["IoT", "Embedded Systems", "ESP32", "FreeRTOS", "Portfolio", "Deepak Sisodiya"],
+  verification: {
+    google: "ncNKTbsLoC-7CFuFXWdXVs1eMdV_drDH579gyXTU_2U",
+  },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
