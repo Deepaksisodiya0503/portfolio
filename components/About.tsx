@@ -20,7 +20,7 @@ const highlights = [
   {
     icon: <GraduationCap size={22} className="text-cyan-400" />,
     title: "Academic Excellence",
-    desc: "CGPA 8.4 in Integrated M.Tech IoT at DAVV Indore (2022–2027).",
+    desc: "CGPA 7.55 in Integrated M.Tech IoT at DAVV Indore (2022–2027).",
   },
 ];
 
