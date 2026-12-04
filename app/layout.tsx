@@ -12,7 +12,7 @@ const personId = siteUrl + "/#person";
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: { default: "Deepak Sisodiya | Embedded & IoT Engineer", template: "%s | Deepak Sisodiya" },
-  description: "Portfolio of Deepak Sisodiya, an Embedded and IoT Engineer in Indore, India. Explore ESP32 firmware, FreeRTOS, LVGL touchscreen interfaces and connected hardware projects.",
+  description: "Embedded & IoT Engineer Deepak Sisodiya in Indore. Explore ESP32 firmware, FreeRTOS, LVGL interfaces and real-world IoT projects.",
   keywords: ["Deepak Sisodiya", "Embedded Engineer", "IoT Engineer", "Embedded Systems", "ESP32", "ESP32-S3", "FreeRTOS", "LVGL", "IoT Projects", "Indore"],
   alternates: { canonical: "/" },
   openGraph: {
