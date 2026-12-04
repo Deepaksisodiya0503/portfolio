@@ -6,7 +6,7 @@ const education = [
     degree: "Integrated M.Tech — Internet of Things (IoT)",
     school: "School of Instrumentation, DAVV",
     period: "2022 – 2027 (Ongoing)",
-    grade: "CGPA: 8.4",
+    grade: "CGPA: 7.55",
     highlight: true,
   },
   {
